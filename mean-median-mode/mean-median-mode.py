@@ -1,4 +1,5 @@
 from collections import Counter
+import statistics
 import numpy as np
 
 def mean_median_mode(x: list) -> dict:
@@ -7,9 +8,6 @@ def mean_median_mode(x: list) -> dict:
     """
     # Write code here
     x = np.asarray(x, dtype = float)
-    count = Counter(x.tolist())
-    highest_freq = max(count.values())
-    mode = min(value for value, c in count.items() if c == highest_freq)
 
-    return{"mean": float(np.mean(x)), "median": float(np.median(x)), "mode": float(mode)}
+    return{"mean": float(np.mean(x)), "median": float(np.median(x)), "mode": float(statistics.mode(x))}
     pass
