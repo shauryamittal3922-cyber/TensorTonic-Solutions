@@ -26,7 +26,7 @@ The result is a scalar (single number), not a vector. This is why the dot produc
 
 ## The Geometric Interpretation
 
-The dot product has a beautiful geometric meaning:
+For two nonzero vectors, the dot product depends on both their lengths and the angle between them.
 
 $$
 x \cdot y = ||x|| \cdot ||y|| \cdot \cos(\theta)
@@ -52,9 +52,9 @@ The dot product can be positive, negative, or zero:
 - The vectors point in roughly the same direction
 
 **Zero dot product ($x \cdot y = 0$):**
-- The angle $\theta$ is exactly 90 degrees
+- Two nonzero vectors with this result meet at 90 degrees
 - The vectors are **orthogonal** (perpendicular)
-- This is extremely important in many applications
+- A zero vector also gives a zero dot product, but it has no direction, so there is no angle to measure.
 
 **Negative dot product ($x \cdot y < 0$):**
 - The angle $\theta$ is obtuse (greater than 90 degrees)
